@@ -1,0 +1,13 @@
+{
+  "domain": "econet_away",
+  "name": "EcoNet Away",
+  "codeowners": ["@dsmitty166"],
+  "config_flow": true,
+  "dependencies": ["econet"],
+  "documentation": "https://github.com/dsmitty166/ha-econet-away",
+  "integration_type": "service",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/dsmitty166/ha-econet-away/issues",
+  "single_config_entry": true,
+  "version": "1.0.0"
+}

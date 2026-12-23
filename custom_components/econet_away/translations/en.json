@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "EcoNet Away",
+        "description": "Adds a switch for the \"I'm Away\" button of the EcoNet app. It uses the EcoNet integration you already have."
+      }
+    },
+    "abort": {
+      "no_econet": "Set up the Rheem EcoNet integration first.",
+      "single_instance_allowed": "Already set up."
+    }
+  },
+  "entity": {
+    "switch": {
+      "away": {
+        "name": "Away"
+      }
+    }
+  }
+}
